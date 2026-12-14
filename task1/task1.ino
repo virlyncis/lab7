@@ -2,8 +2,8 @@
 #include <ESP8266WebServer.h>
 
 // Данные Wi-Fi
-const char* ssid = "Ann";
-const char* password = "1234567890";
+const char* ssid = "Your_SSID";
+const char* password = "Your_PASSWORD";
 
 // Создание веб-сервера
 ESP8266WebServer server(80);
